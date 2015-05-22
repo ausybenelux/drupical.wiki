@@ -10,7 +10,15 @@ When implementing a new ticket or creating a bug fix an issue branch should be c
 <br>**Issues should never be merged directly into the main branches!**
 <br>**A pull request must be tested and merged by another person, you can never merge your own issue.**
 
-# 3.2 Github
+# 3.2 Release Management
+
+Releases follow the [Semantic Versioning](http://semver.org/) spec.
+
+Each milestone will result in a new release. A release should always contain stable code that has been reviewed and tested.
+
+Each release must be accompanied by a set of release notes that provides a summary of all fixed issues from the milestone.
+
+# 3.3 Github
 [Here](https://guides.github.com/features/issues) you can find all the Github documentation.
 
 ## Golden Rules
